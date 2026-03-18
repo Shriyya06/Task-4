@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Personal Portfolio</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+	<link rel="icon" href="https://avatars.githubusercontent.com/u/583231?v=4">
+</head>
+<body>
+	<div class="scroll-progress" id="scrollProgress"></div>
+	<nav class="navbar" id="navbar">
+		<div class="logo">Portfolio</div>
+		<ul class="nav-links" id="navLinks">
+			<li><a href="#hero">Home</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#skills">Skills</a></li>
+			<li><a href="#projects">Projects</a></li>
+			<li><a href="#experience">Experience</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+		<div class="nav-actions">
+			<button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+			<div class="hamburger" id="hamburger">
+				<span></span><span></span><span></span>
+			</div>
+		</div>
+	</nav>
+	<section class="hero" id="hero">
+		<div class="hero-content">
+			<div class="profile-img-glass">
+				<img src="https://avatars.githubusercontent.com/u/583231?v=4" alt="Profile" class="profile-img">
+			</div>
+			<h1 class="hero-title">Hi, I'm <span class="highlight">Shriya</span></h1>
+			<h2 class="hero-role"><span id="typing"></span></h2>
+			<p class="hero-tagline">Building modern web experiences with passion and creativity.</p>
+			<div class="hero-buttons">
+				<a href="#projects" class="btn glass-btn">View Projects</a>
+				<a href="#contact" class="btn glass-btn">Contact Me</a>
+			</div>
+		</div>
+	</section>
+	<section class="about glass-section" id="about">
+		<h2>About Me</h2>
+		<p>I'm Shriya, a Full Stack Developer with a strong background in Computer Science. I love creating beautiful, functional, and accessible web applications.</p>
+		<div class="about-details">
+			<div class="about-education">
+				<h3>Education</h3>
+				<p>B.Tech in Computer Science, XYZ University</p>
+			</div>
+			<div class="about-skills">
+				<h3>Skills Summary</h3>
+				<ul>
+					<li>Web Development</li>
+					<li>UI/UX Design</li>
+					<li>Cloud Deployment</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<section class="skills glass-section" id="skills">
+		<h2>Skills</h2>
+		<div class="skills-cards">
+			<div class="skill-card">
+				<h3>HTML</h3>
+				<div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+			</div>
+			<div class="skill-card">
+				<h3>CSS</h3>
+				<div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+			</div>
+			<div class="skill-card">
+				<h3>JavaScript</h3>
+				<div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+			</div>
+			<div class="skill-card">
+				<h3>React</h3>
+				<div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+			</div>
+			<div class="skill-card">
+				<h3>Node.js</h3>
+				<div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+			</div>
+		</div>
+	</section>
+	<section class="projects glass-section" id="projects">
+		<h2>Projects</h2>
+		<div class="projects-cards">
+			<div class="project-card">
+				<img src="https://images.unsplash.com/photo-1465101046530-73398c7f1d28?auto=format&fit=crop&w=400&q=80" alt="Project 1">
+				<h3>Portfolio Website</h3>
+				<p>A modern portfolio site with glassmorphism and dark mode.</p>
+				<div class="project-links">
+					<a href="https://github.com/example/portfolio" target="_blank">GitHub</a>
+					<a href="https://example.com/portfolio" target="_blank">Live Demo</a>
+				</div>
+			</div>
+			<div class="project-card">
+				<img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 2">
+				<h3>Task Manager App</h3>
+				<p>Organize tasks efficiently with a beautiful UI and animations.</p>
+				<div class="project-links">
+					<a href="https://github.com/example/task-manager" target="_blank">GitHub</a>
+					<a href="https://example.com/task-manager" target="_blank">Live Demo</a>
+				</div>
+			</div>
+			<div class="project-card">
+				<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Project 3">
+				<h3>Weather Dashboard</h3>
+				<p>Real-time weather dashboard with API integration and responsive design.</p>
+				<div class="project-links">
+					<a href="https://github.com/example/weather-dashboard" target="_blank">GitHub</a>
+					<a href="https://example.com/weather-dashboard" target="_blank">Live Demo</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="experience glass-section" id="experience">
+		<h2>Experience & Achievements</h2>
+		<div class="timeline">
+			<div class="timeline-item">
+				<div class="timeline-dot"></div>
+				<div class="timeline-content">
+					<h3>2025 - Present</h3>
+					<p>Full Stack Developer at ABC Tech</p>
+				</div>
+			</div>
+			<div class="timeline-item">
+				<div class="timeline-dot"></div>
+				<div class="timeline-content">
+					<h3>2024</h3>
+					<p>Winner, Hackathon XYZ</p>
+				</div>
+			</div>
+			<div class="timeline-item">
+				<div class="timeline-dot"></div>
+				<div class="timeline-content">
+					<h3>2023</h3>
+					<p>Intern, DEF Solutions</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="contact glass-section" id="contact">
+		<h2>Contact Me</h2>
+		<form class="contact-form" id="contactForm">
+			<input type="text" name="name" placeholder="Your Name" required>
+			<input type="email" name="email" placeholder="Your Email" required>
+			<textarea name="message" placeholder="Your Message" required></textarea>
+			<button type="submit" class="btn glass-btn">Send Message</button>
+		</form>
+		<div class="social-icons">
+			<a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+			<a href="https://github.com" target="_blank" aria-label="GitHub"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub"></a>
+			<a href="https://twitter.com" target="_blank" aria-label="Twitter"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+		</div>
+	</section>
+	<footer class="footer">
+		<p>&copy; 2026 Shriya. All rights reserved.</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
